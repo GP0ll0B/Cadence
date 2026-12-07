@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @font-face {
+      font-family: "Instrument Serif";
+      src: url("fonts/instrument-serif.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "IBM Plex Mono";
+      src: url("fonts/ibm-plex-mono.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+    }
+    html, body {
+      margin: 0;
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #0c0d10;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(ellipse 70% 80% at 50% 46%, #17191f 0%, #0c0d10 68%);
+    }
+    .lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 26px;
+    }
+    h1 {
+      margin: 0;
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+      font-size: 248px;
+      line-height: 0.86;
+      letter-spacing: -0.03em;
+      color: #f3f1ec;
+    }
+    .wave {
+      display: flex;
+      align-items: center;
+      height: 72px;
+      gap: 16px;
+    }
+    .wave i {
+      display: block;
+      width: 4px;
+      border-radius: 2px;
+      background: #8b93a1;
+    }
+    p {
+      margin: 0;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 22px;
+      line-height: 1;
+      letter-spacing: 0.16em;
+      color: #8b93a1;
+    }
+  </style>
+</head>
+<body>
+  <div class="lockup">
+    <h1>Cadence</h1>
+    <div class="wave" aria-hidden="true">
+      <i style="height:10px"></i>
+      <i style="height:16px"></i>
+      <i style="height:26px"></i>
+      <i style="height:42px"></i>
+      <i style="height:22px"></i>
+      <i style="height:12px"></i>
+      <i style="height:18px"></i>
+      <i style="height:34px"></i>
+      <i style="height:58px"></i>
+      <i style="height:40px"></i>
+      <i style="height:18px"></i>
+      <i style="height:12px"></i>
+      <i style="height:24px"></i>
+      <i style="height:48px"></i>
+      <i style="height:64px"></i>
+      <i style="height:36px"></i>
+      <i style="height:16px"></i>
+      <i style="height:28px"></i>
+      <i style="height:20px"></i>
+      <i style="height:10px"></i>
+    </div>
+    <p>Speech, as it arrives.</p>
+  </div>
+</body>
+</html>
